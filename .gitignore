@@ -1,0 +1,17 @@
+﻿.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+frontend-backup*/
+frontend.zip
+.pytest_cache/
+.coverage
+*.log
